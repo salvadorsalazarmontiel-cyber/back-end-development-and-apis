@@ -1,0 +1,12 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "A prime number checker module",
+  "keywords": [
+    "prime",
+    "checker"
+  ],
+  "license": "MIT",
+  "author": "Developer",
+  "type": "commonjs"
+}

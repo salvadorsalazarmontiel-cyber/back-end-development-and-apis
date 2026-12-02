@@ -1,0 +1,9 @@
+{
+  "name": "build-a-personal-profile-app",
+  "version": "1.0.0",
+  "description": "Personal profile app",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
